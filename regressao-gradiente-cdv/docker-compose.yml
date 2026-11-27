@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    container_name: regressao-gradiente-cdv
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
