@@ -41,6 +41,8 @@ regressao-gradiente-cdv/
 
 Para um guia passo a passo completo (via **Docker** em `localhost:8501` ou via **Python local**), consulte [COMO_RODAR.md](COMO_RODAR.md).
 
+Para o relatório detalhado do funcionamento de cada módulo, métrica, gráfico da interface e uma seção dedicada exclusivamente à fundamentação matemática completa, consulte [RELATORIO.md](RELATORIO.md).
+
 Resumo rápido com Docker:
 ```bash
 docker compose up --build
